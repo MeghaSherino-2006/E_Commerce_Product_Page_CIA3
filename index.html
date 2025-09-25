@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyShop - Stylish Headphones</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">MyShop</a>
+      <div class="position-relative ms-auto">
+        <button class="btn btn-outline-light position-relative" id="cart-btn">
+          🛒 Cart
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Top Product Carousel -->
+  <div id="headphoneCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#headphoneCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#headphoneCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#headphoneCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="image1.2.jpg" class="d-block w-100" alt="Headphone 1">
+      </div>
+      <div class="carousel-item">
+        <img src="image2.2.jpg" class="d-block w-100" alt="Headphone 2">
+      </div>
+      <div class="carousel-item">
+        <img src="image2.3.jpg" class="d-block w-100" alt="Headphone 3">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#headphoneCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#headphoneCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Product Info -->
+  <div class="container my-5 text-center">
+    <h2 class="fw-bold">Stylish Headphones</h2>
+    <p class="text-muted">Category: Electronics</p>
+    <h4 class="text-success">$99.99</h4>
+    <p>Experience immersive sound quality with these stylish wireless headphones. Long battery life, noise cancellation, 
+      and a comfortable fit make them perfect for music lovers.</p>
+    <button class="btn btn-primary btn-lg add-to-cart-btn" data-pid="101">Add to Cart</button>
+
+    <hr>
+    <h5>Customer Reviews</h5>
+    <div class="mb-2">
+      <span class="star">★ ★ ★ ★ ☆</span>
+      <small class="text-muted">(120 reviews)</small>
+    </div>
+    <blockquote class="blockquote">
+      <p>"Excellent sound and very comfortable!"</p>
+      <footer class="blockquote-footer">Alex P.</footer>
+    </blockquote>
+  </div>
+
+  <!-- Similar Products -->
+  <div class="container my-5">
+    <h3 class="mb-4 text-center">Similar Products</h3>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="similar-products"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    &copy; 2025 MyShop. All rights reserved.
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cart-toast" class="toast align-items-center text-bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">✅ Item added to cart!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
